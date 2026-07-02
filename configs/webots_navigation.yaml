@@ -1,0 +1,13 @@
+algorithm: "sarsa"
+environment: "webots_navigation"
+grid_size: 6
+alpha: 0.2
+gamma: 0.95
+epsilon: 1.0
+epsilon_decay: 0.99
+epsilon_min: 0.05
+episodes: 300
+max_steps: 100
+seed: 42
+eval_episodes: 20
+render_during_training: false

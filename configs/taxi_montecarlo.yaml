@@ -1,0 +1,13 @@
+algorithm: "monte_carlo"
+environment: "Taxi-v4"
+alpha: 0.1
+gamma: 0.99
+epsilon: 1.0
+epsilon_decay: 0.9995
+epsilon_min: 0.01
+episodes: 8000
+max_steps: 200
+seed: 42
+eval_episodes: 100
+render_during_training: false
+render_interval: 2000

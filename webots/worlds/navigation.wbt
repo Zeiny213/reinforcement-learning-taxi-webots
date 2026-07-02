@@ -1,0 +1,115 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+
+WorldInfo {
+  info [
+    "Isolated e-puck robot navigation environment using Q-Learning and SARSA"
+  ]
+  title "E-puck Navigation RL"
+}
+Viewpoint {
+  fieldOfView 1
+  orientation -0.3493055074619122 0.2771103313304214 0.8950952612581078 1.7366651094636059
+  position 0 -1.5 1.2
+}
+Background {
+  skyColor [
+    0.8 0.8 0.8
+  ]
+}
+DirectionalLight {
+  ambientIntensity 1
+  direction 0.2 -1 -0.5
+  castShadows TRUE
+}
+RectangleArena {
+  name "arena"
+  floorSize 1.2 1.2
+  floorTileSize 0.3 0.3
+  wallThickness 0.05
+}
+Solid {
+  translation 0.3 0.3 0.02
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.1 0.1
+        roughness 0.5
+        metalness 0
+      }
+      geometry Cylinder {
+        height 0.04
+        radius 0.05
+      }
+    }
+  ]
+  name "goal"
+  model "goal_cylinder"
+}
+Solid {
+  translation -0.2 0.2 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.2 0.4 0.8
+        roughness 0.5
+        metalness 0
+      }
+      geometry Box {
+        size 0.1 0.1 0.1
+      }
+    }
+  ]
+  name "obstacle1"
+}
+Solid {
+  translation 0.2 -0.2 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.2 0.4 0.8
+        roughness 0.5
+        metalness 0
+      }
+      geometry Box {
+        size 0.1 0.1 0.1
+      }
+    }
+  ]
+  name "obstacle2"
+}
+Solid {
+  translation -0.2 -0.2 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.2 0.4 0.8
+        roughness 0.5
+        metalness 0
+      }
+      geometry Box {
+        size 0.1 0.1 0.1
+      }
+    }
+  ]
+  name "obstacle3"
+}
+E-puck {
+  hidden position_0_0 17094.32474629377
+  hidden position_0_1 14854.764184188307
+  hidden linearVelocity_0 7.511475491342603e-09 6.830309212122296e-08 0.0003998017394763072
+  hidden angularVelocity_0 3.2099520412722884e-07 4.91700866056985e-07 0.059522924076985215
+  hidden rotation_1 0 0.9999999999999999 0 4.0607107652936225
+  hidden linearVelocity_1 -0.0006820414748437379 -0.0012901300736785511 -0.00013857085488218072
+  hidden angularVelocity_1 0.058137594761514144 -0.03207234025305228 0.017440615550925728
+  hidden rotation_2 0 1 0 1.3141180157644676
+  hidden linearVelocity_2 0.0006820611298271246 0.0012902636730796834 -0.00013857331658875257
+  hidden angularVelocity_2 -0.058136952853762525 0.03207332295620313 0.017440619736659113
+  translation 0.4039063978372776 -0.3993643954344363 -0.00011408293815823485
+  rotation -5.748063413700965e-09 2.8859591183717456e-08 -0.9999999999999996 0.5022230768813339
+  name "EPUCK"
+  controller "<extern>"
+  supervisor TRUE
+}

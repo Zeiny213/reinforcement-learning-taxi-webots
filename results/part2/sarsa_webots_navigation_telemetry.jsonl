@@ -1,0 +1,15 @@
+{"episode": 1, "reward": -59.0, "steps": 40, "epsilon": 0.99, "time_taken_s": 0.18980765342712402, "timestamp": 1779545549.9484124}
+{"episode": 2, "reward": -66.0, "steps": 47, "epsilon": 0.9801, "time_taken_s": 0.2205061912536621, "timestamp": 1779545550.1689186}
+{"episode": 3, "reward": -84.0, "steps": 65, "epsilon": 0.9702989999999999, "time_taken_s": 0.30678486824035645, "timestamp": 1779545550.4757035}
+{"episode": 4, "reward": -77.0, "steps": 58, "epsilon": 0.96059601, "time_taken_s": 0.27967309951782227, "timestamp": 1779545550.7553766}
+{"episode": 5, "reward": -75.0, "steps": 56, "epsilon": 0.9509900498999999, "time_taken_s": 0.270458459854126, "timestamp": 1779545551.025835}
+{"episode": 6, "reward": -29.0, "steps": 10, "epsilon": 0.9414801494009999, "time_taken_s": 0.060616254806518555, "timestamp": 1779545551.0864513}
+{"episode": 7, "reward": -50.0, "steps": 31, "epsilon": 0.9320653479069899, "time_taken_s": 0.14576339721679688, "timestamp": 1779545551.2322147}
+{"episode": 8, "reward": -60.0, "steps": 41, "epsilon": 0.92274469442792, "time_taken_s": 0.20135951042175293, "timestamp": 1779545551.4355793}
+{"episode": 9, "reward": -31.0, "steps": 12, "epsilon": 0.9135172474836407, "time_taken_s": 0.05267620086669922, "timestamp": 1779545551.4882555}
+{"episode": 10, "reward": -100.0, "steps": 100, "epsilon": 0.9043820750088043, "time_taken_s": 0.5088837146759033, "timestamp": 1779545551.9971392}
+{"episode": 11, "reward": -36.0, "steps": 17, "epsilon": 0.8953382542587163, "time_taken_s": 0.08842182159423828, "timestamp": 1779545552.085561}
+{"episode": 12, "reward": -79.0, "steps": 60, "epsilon": 0.8863848717161291, "time_taken_s": 0.33823490142822266, "timestamp": 1779545552.423796}
+{"episode": 13, "reward": -53.0, "steps": 34, "epsilon": 0.8775210229989678, "time_taken_s": 0.1797168254852295, "timestamp": 1779545552.6055448}
+{"episode": 14, "reward": -70.0, "steps": 51, "epsilon": 0.8687458127689781, "time_taken_s": 0.26999855041503906, "timestamp": 1779545552.8755434}
+{"episode": 15, "reward": -100.0, "steps": 100, "epsilon": 0.8600583546412883, "time_taken_s": 0.5098433494567871, "timestamp": 1779545553.3853867}
